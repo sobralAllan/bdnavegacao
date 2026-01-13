@@ -1,0 +1,19 @@
+npx create-expo-app myapp -> instalar o expo
+
+npx expo install expo-sqlite -> instalar o bd
+
+npm install --save react-native-sqlite-storage - Verificando a versão do sqlite com o reactnative
+
+
+Construir o Build de Projeto: 
+
+Tente gerar o keystore localmente (ou limpar o cache)
+npx eas build:cancel
+npx eas credentials
+
+Se quiser forçar a regeneração do keystore:
+npx eas credentials -p android
+
+Tente novamente o build
+npx eas build --platform android --profile preview
+
